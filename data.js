@@ -12,9 +12,9 @@ const portfolioData = {
   // ----------------------------------------------------------
   // 🧑 PERSONAL INFO
   // ----------------------------------------------------------
-  name: "Chinmay Ingle",
-  firstName: "Chinmay",   // Used in the hero greeting
-  lastName: "Ingle",      // Displayed large in the hero section
+  name: "Sharayu Deshmukh",
+  firstName: "Sharayu",   // Used in the hero greeting
+  lastName: "Deshmukh",      // Displayed large in the hero section
   tagline: "Engineering Student & Aspiring Developer",
   resumeLink: "#",        // Link to your resume (Google Drive, etc.)
 
@@ -106,15 +106,15 @@ When I'm not coding, you'll find me playing chess or reading tech blogs.`,
     },
     {
       degree: "HSC (12th Grade)",
-      institution: "ABC Junior College, Pune",
+      institution: "Late P B jog Junior College, Pune",
       duration: "2022 – 2024",
-      description: "Science stream with Computer Science. Scored 89%.",
+      description: "Science stream with Computer Science. Scored 80%.",
     },
     {
       degree: "SSC (10th Grade)",
-      institution: "XYZ High School, Pune",
+      institution: "BVB PVM. School, Pune",
       duration: "2022",
-      description: "Scored 92% with distinction.",
+      description: "Scored 92.60% with distinction.",
     },
   ],
 
@@ -129,22 +129,22 @@ When I'm not coding, you'll find me playing chess or reading tech blogs.`,
     socialLinks: [
       {
         platform: "GitHub",
-        url: "https://github.com/chinmayingle26",
+        url: "https://github.com/sharayudeshmukh29",
         icon: "github",
       },
       {
         platform: "LinkedIn",
-        url: "https://linkedin.com/in/chinmayingle",
+        url: "https://linkedin.com/in/sharayu deshmukh",
         icon: "linkedin",
       },
       {
         platform: "Twitter",
-        url: "https://twitter.com/chinmayingle",
+        url: "https://twitter.com/sharayudeshmukh",
         icon: "twitter",
       },
       {
         platform: "Instagram",
-        url: "https://instagram.com/chinmayingle",
+        url: "https://instagram.com/deshmukh",
         icon: "instagram",
       },
     ],
