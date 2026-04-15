@@ -100,7 +100,7 @@ When I'm not coding, you'll find me playing chess or reading tech blogs.`,
   education: [
     {
       degree: "B.E. in Artificial Intelligence and Machine Learning",
-      institution: "Savitribai Phule Pune University",
+      institution: "AISSMS COE",
       duration: "2024 – 2028",
       description: "Currently in Second Year. CGPA: 8.5 / 10",
     },
